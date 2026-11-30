@@ -130,6 +130,23 @@ async function renderSite() {
       </article>`;
     }).join("");
 
+    // 문학 웹진 연재 장편: 아직 단행본 출간 전인 작품을 별도 분류
+    $("serial-novels").innerHTML = (works.serial_novels || []).map(x => {
+      const episodes = x.episodes || [];
+      const firstUrl = episodes[0]?.url || "";
+      return `<div class="row serial-novel-row ${firstUrl ? "linked" : ""}">
+        <span class="year">${x.year}</span>
+        <span class="main">
+          <span class="title">${external(firstUrl, `「${x.title}」`)}</span>
+          <span class="sub">${[x.type, x.publication, x.period].filter(Boolean).join(" · ")}</span>
+          ${x.award ? `<span class="serial-novel-award">${x.award}</span>` : ""}
+          ${x.description ? `<span class="serial-novel-description">${x.description}</span>` : ""}
+          ${episodes.length ? `<span class="serial-novel-episodes">${episodes.map(e => external(e.url, e.label + " 읽기 ↗")).join("　")}</span>` : ""}
+        </span>
+        <span class="right">${x.status || ""}</span>
+      </div>`;
+    }).join("");
+
     // 단행본
     $("books").innerHTML = (works.books || []).map(x => row({
       year:x.year,
