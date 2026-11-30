@@ -1099,3 +1099,19 @@ footer{
   .archive-back{margin-bottom:35px}
   .archive-page .archive-section{padding-bottom:48px}
 }
+
+/* Serialized long-form fiction, distinct from published books */
+.serial-novel-row .main{display:block}
+.serial-novel-award,
+.serial-novel-description,
+.serial-novel-episodes{display:block;margin-top:7px;font-size:12px}
+.serial-novel-award{font-weight:600;color:var(--accent)}
+.serial-novel-description{color:var(--muted)}
+.serial-novel-episodes{margin-top:13px;font-weight:600}
+.serial-novel-episodes a{text-decoration:underline;text-underline-offset:3px}
+.serial-novel-row .right{white-space:nowrap}
+@media(max-width:700px){
+  .serial-novel-row{grid-template-columns:52px minmax(0,1fr) 40px}
+  .serial-novel-row .right{font-size:10px;text-align:right}
+  .serial-novel-row.linked .right:after{display:none}
+}
