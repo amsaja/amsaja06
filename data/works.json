@@ -69,5 +69,25 @@
       "url": "",
       "status": "절판"
     }
+  ],
+  "serial_novels": [
+    {
+      "year": "2026",
+      "start_date": "2026.12.01",
+      "title": "헤이, 홈",
+      "type": "장편소설",
+      "publication": "《문장웹진》",
+      "period": "2026년 12월~2027년 2월",
+      "status": "연재 중",
+      "award": "2026 아르코장편소설창작지원 선정작",
+      "description": "집과 환대, 함께 살아가는 일의 의미를 묻는 장편소설.",
+      "episodes": [
+        {
+          "label": "1회",
+          "date": "2026.12.01",
+          "url": "https://munjang.or.kr/board.es?mid=a21500000000&bid=0080&act=view&ord=B&list_no=114396&nPage=1&nvlTab=NVEL002"
+        }
+      ]
+    }
   ]
 }
