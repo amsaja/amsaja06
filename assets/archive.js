@@ -8,6 +8,12 @@ async function loadData(name) {
 
 function makeArchiveItems(works, columns, talks, press, awards, translations, blurbs) {
   const items = [
+    ...(works.serial_novels || []).map(x => ({
+      category: "작품", date: x.start_date || x.year,
+      title: "「" + x.title + "」",
+      detail: [x.type, x.publication, x.status, x.award].filter(Boolean).join(" · "),
+      url: (x.episodes || [])[0]?.url || ""
+    })),
     ...(works.books || []).map(x => ({
       category: "작품", date: x.year, title: "『" + x.title + "』",
       detail: [x.type, x.publisher].filter(Boolean).join(" · "), url: x.url || ""
