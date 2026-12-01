@@ -87,6 +87,22 @@
           "date": "2026.12.01",
           "url": "https://munjang.or.kr/board.es?mid=a21500000000&bid=0080&act=view&ord=B&list_no=114396&nPage=1&nvlTab=NVEL002"
         }
+      ],
+      "english_title": "Hej, Home",
+      "featured": true,
+      "schedule": [
+        {
+          "label": "1회",
+          "date": "2026.12.01"
+        },
+        {
+          "label": "2회",
+          "date": "2027.01.01"
+        },
+        {
+          "label": "3회",
+          "date": "2027.02.01"
+        }
       ]
     }
   ]
