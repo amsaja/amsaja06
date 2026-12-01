@@ -64,6 +64,23 @@ async function renderSite() {
       loadJSON(DATA_FILES.meta)
     ]);
 
+    // 지금 읽을 수 있는 연재 작품: works.json만 수정하면 자동 갱신
+    const activeSerial = (works.serial_novels || []).find(x => x.status === "연재 중") || (works.serial_novels || [])[0];
+    if (activeSerial) {
+      const firstEpisode = (activeSerial.episodes || [])[0];
+      $("now-feature").innerHTML = `<div class="now-feature-copy">
+        <span class="now-label">${activeSerial.publication || "NEW WRITING"} · ${activeSerial.period || activeSerial.year}</span>
+        <h2>「${activeSerial.title}」<span class="now-star" aria-hidden="true">✳</span></h2>
+        <p>${activeSerial.description || ""}</p>
+        <span class="now-award">${activeSerial.award || ""}</span>
+      </div>
+      <a class="now-read" href="${firstEpisode?.url || "#work"}" ${firstEpisode?.url ? 'target="_blank" rel="noopener"' : ""}>
+        <span>지금 읽기</span><span aria-hidden="true">↗</span>
+      </a>`;
+    } else {
+      $("now").hidden = true;
+    }
+
     // 소개
     $("name").textContent = profile.name_ko;
     $("roles").textContent = profile.roles;
