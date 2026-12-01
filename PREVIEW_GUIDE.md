@@ -4,6 +4,7 @@
 - **새로운 시안:** https://amsaja.github.io/amsaja06/preview.html
 - **새 시안 아카이브:** https://amsaja.github.io/amsaja06/preview-archive.html
 - **이전 시안 보관:** https://amsaja.github.io/amsaja06/preview-v1.html
+- **화려한 2차 시안 보관:** https://amsaja.github.io/amsaja06/preview-v2.html
 - **현재 공개 홈페이지:** https://amsaja.github.io/amsaja06/
 
 공개 홈페이지의 `index.html`, `archive.html`, `assets/style.css`, `assets/app.js`는 이번 작업에서 변경하지 않았습니다.
@@ -32,8 +33,8 @@
 
 ## 디자인 구조
 - `preview.html` — 새 포트폴리오 구조
-- `assets/preview-v2.css` — 색상, 글꼴, 배치, 모바일 반응형
-- `assets/preview-v2.js` — JSON 데이터 렌더링
+- `assets/preview-v3.css` — 색상, 글꼴, 배치, 모바일 반응형
+- `assets/preview-v3.js` — JSON 데이터 렌더링
 - `preview-archive.html` — 새 디자인 아카이브 (기존 `assets/archive.js` 사용)
 
 ## 점검 항목
@@ -42,3 +43,8 @@
 - 대비, 키보드 이동, 이미지 대체 텍스트, 줄바꿈, 가로 스크롤
 
 디자인을 승인하기 전에는 공개 홈페이지 파일로 복사하거나 병합하지 않습니다.
+
+## 디자인 3차 정리
+- 배경은 따뜻한 흰색, 본문은 검정, 강조는 코럴 한 색상으로 통일했습니다.
+- 자동 움직임, 스티커, 회전된 사진, 제각각인 카드 배경색을 제거했습니다.
+- 메인에서는 일부 대표 기록만 보여주고 전체 목록은 아카이브에서 검색합니다.
