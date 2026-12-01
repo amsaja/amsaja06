@@ -3,124 +3,144 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="소설가 김슬기의 작품과 활동을 소개하는 새로운 포트폴리오 미리보기. 장편소설, 단편소설, 에세이, 칼럼, 강연과 아카이브.">
+  <meta name="description" content="소설가 김슬기의 작품과 활동을 한 권의 매거진처럼 살펴보는 포트폴리오. 장편소설, 출간 도서, 단편, 칼럼, 강연과 기록.">
   <meta name="robots" content="noindex,nofollow">
-  <meta name="theme-color" content="#f5f3eb">
-  <meta property="og:title" content="김슬기 | A Life in Stories">
-  <meta property="og:description" content="쓰고, 읽고, 만나며 이어지는 이야기들. 소설가 김슬기의 포트폴리오 미리보기.">
-  <title>김슬기 — A Life in Stories | 리디자인 미리보기</title>
+  <meta name="theme-color" content="#f6f4ee">
+  <meta property="og:title" content="김슬기 | A Writer's Portfolio">
+  <meta property="og:description" content="김슬기의 이야기들. 목차에서 원하는 챕터를 골라 읽어보세요.">
+  <title>김슬기 — Stories in Progress | 포트폴리오 미리보기</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/preview-v3.css?v=2026120101">
-  <script src="assets/preview-v3.js?v=2026120101" defer></script>
+  <link rel="stylesheet" href="assets/folio.css?v=20261201a">
+  <script src="assets/folio.js?v=20261201a" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">본문으로 건너뛰기</a>
-  <div class="preview-ribbon"><span>DESIGN PREVIEW · EDITORIAL PORTFOLIO</span><a href="index.html">기존 홈페이지 ↗</a></div>
-  <header class="site-header" id="top">
+  <div class="preview-notice"><span>DESIGN PREVIEW <span aria-hidden="true">/</span> MAGAZINE EDITION</span><a href="index.html">기존 홈페이지 보기 ↗</a></div>
+  <header class="site-header">
     <div class="shell header-inner">
-      <a class="wordmark" href="#top" aria-label="김슬기, 맨 위로"><span class="wordmark-dot" aria-hidden="true"></span>KIM SEULGI<span class="wordmark-plus" aria-hidden="true">✳</span></a>
-      <nav class="desktop-nav" aria-label="주요 메뉴">
-        <a href="#spotlight">NOW</a><a href="#books">BOOKS</a><a href="#writing">WRITING</a><a href="#about">ABOUT</a><a href="#talks">TALKS</a><a href="preview-archive.html">ARCHIVE ↗</a>
-      </nav>
-      <a class="header-contact" href="mailto:amsajabooks@naver.com">CONTACT <span aria-hidden="true">↗</span></a>
-      <details class="mobile-menu">
-        <summary aria-label="메뉴 열기"><span></span><span></span><span class="sr-only">메뉴</span></summary>
-        <nav aria-label="모바일 메뉴"><a href="#spotlight">지금 읽는 작품</a><a href="#books">책과 번역</a><a href="#writing">소설과 칼럼</a><a href="#about">작가 소개</a><a href="#talks">강연과 수업</a><a href="preview-archive.html">전체 아카이브 ↗</a><a href="#contact">연락하기</a></nav>
-      </details>
+      <a class="brand" href="#cover" data-go="cover" aria-label="김슬기 포트폴리오 표지로 이동">KIM SEULGI<span class="brand-dot">.</span></a>
+      <div class="header-edition">A WRITER'S PORTFOLIO <span aria-hidden="true">—</span> SEOUL</div>
+      <div class="header-actions">
+        <span class="chapter-counter" id="chapter-counter" aria-live="polite">COVER / 06</span>
+        <a href="#cover" data-go="cover" class="index-button"><span class="index-lines" aria-hidden="true">☷</span> 목차 <span class="index-en">INDEX</span></a>
+      </div>
     </div>
+    <div class="chapter-progress" aria-hidden="true"><span id="chapter-progress"></span></div>
   </header>
 
   <main id="main">
-    <section class="hero shell" aria-labelledby="hero-title">
-      <div class="hero-overline"><span class="micro-label">A WRITER'S UNIVERSE</span><span class="hero-index">ISSUE NO. 01 <span aria-hidden="true">✳</span> SEOUL, KOREA</span></div>
-      <div class="hero-grid">
-        <div class="hero-type">
-          <p class="hero-kicker"><span class="live-dot" aria-hidden="true"></span> NOVELIST / WRITER / SEOUL</p>
-          <h1 id="hero-title"><span class="hero-title-line">김슬기<span class="hero-title-mark">.</span></span><span class="hero-title-line hero-title-line2">그리고</span><span class="hero-title-line hero-title-line3">이야기들<span class="hero-asterisk" aria-hidden="true">✳</span></span></h1>
-          <p class="hero-caption">소설을 쓰고, 이야기를 나누고,<br>다음 장면을 궁리합니다.</p>
+    <!-- COVER / CONTENTS -->
+    <section class="page cover-page is-active" id="cover" data-page="cover" aria-labelledby="cover-title">
+      <div class="shell cover-layout">
+        <div class="cover-editorial">
+          <div class="cover-topline"><span>ISSUE 01 <span class="accent">/</span> 2026—27</span><span>FICTION · NONFICTION · BEYOND</span></div>
+          <div class="cover-title-block">
+            <p class="overline">A LIFE IN STORIES</p>
+            <h1 id="cover-title">김슬기<span class="accent">.</span></h1>
+            <p class="cover-english">Stories<br>in progress<span class="accent">.</span></p>
+            <p class="cover-intro">소설을 쓰고, 이야기를 나누고,<br>다음 장면을 궁리합니다.</p>
+          </div>
+          <div class="cover-portrait">
+            <img src="assets/images/profile.jpg" alt="소설가 김슬기 프로필 사진" fetchpriority="high">
+            <div class="portrait-note"><strong>THE PERSON<br>BEHIND THE PAGES</strong><span>2024년 《국제신문》 신춘문예로 등단한 소설가</span></div>
+          </div>
+          <div class="cover-bottomline"><span>KIM SEULGI / NOVELIST</span><span>01—06</span></div>
         </div>
-        <figure class="hero-photo">
-          <div class="hero-photo-frame"><img id="hero-image" src="assets/images/profile.jpg" alt="소설가 김슬기 프로필 사진" fetchpriority="high"></div>
-          <figcaption><span>THE PERSON BEHIND THE PAGES</span><span aria-hidden="true">↗</span></figcaption>
-          
-        </figure>
+        <nav class="contents" aria-label="포트폴리오 목차">
+          <div class="contents-heading"><span>CONTENTS</span><span>목차</span></div>
+          <p class="contents-guide">궁금한 장을 골라 읽어보세요.<br>각 챕터는 독립된 매거진 지면으로 이어집니다.</p>
+          <ol class="toc">
+            <li><a href="#now" data-go="now"><span class="toc-num">01</span><span class="toc-name">NOW <small>지금 쓰고 있는 이야기</small></span><span class="toc-arrow" aria-hidden="true">↗</span></a></li>
+            <li><a href="#books" data-go="books"><span class="toc-num">02</span><span class="toc-name">BOOKS <small>출간한 책과 해외 번역</small></span><span class="toc-arrow" aria-hidden="true">↗</span></a></li>
+            <li><a href="#writing" data-go="writing"><span class="toc-num">03</span><span class="toc-name">WRITING <small>소설과 칼럼</small></span><span class="toc-arrow" aria-hidden="true">↗</span></a></li>
+            <li><a href="#about" data-go="about"><span class="toc-num">04</span><span class="toc-name">ABOUT <small>작가 소개와 수상·선정</small></span><span class="toc-arrow" aria-hidden="true">↗</span></a></li>
+            <li><a href="#encounters" data-go="encounters"><span class="toc-num">05</span><span class="toc-name">ENCOUNTERS <small>강연, 수업, 기사와 인터뷰</small></span><span class="toc-arrow" aria-hidden="true">↗</span></a></li>
+            <li><a href="#archive" data-go="archive"><span class="toc-num">06</span><span class="toc-name">ARCHIVE <small>모든 기록 찾아보기</small></span><span class="toc-arrow" aria-hidden="true">↗</span></a></li>
+          </ol>
+          <div class="contents-foot"><span>READ IN ANY ORDER.</span><a href="#now" data-go="now">첫 장부터 읽기 <span aria-hidden="true">→</span></a></div>
+        </nav>
       </div>
-      <div class="hero-bottom"><p id="hero-bio">2024년 국제신문 신춘문예로 등단한 소설가 김슬기입니다.</p><a href="#discover" class="hero-scroll">SCROLL TO EXPLORE <span aria-hidden="true">↓</span></a></div>
     </section>
 
-    <section id="spotlight" class="spotlight" aria-labelledby="spotlight-heading">
-      <div class="shell spotlight-grid">
-        <div class="spotlight-art" aria-hidden="true"><span class="spotlight-art-top">CURRENTLY SERIALIZING</span><span class="spotlight-art-title">HEY,<br>HOME<span>!</span></span><span class="spotlight-art-foot">AN ONGOING NOVEL / 2026—27</span></div>
-        <div class="spotlight-copy">
-          <div class="section-topline light"><span>01 / ON THE PAGE</span><span class="topline-star" aria-hidden="true">✳</span></div>
-          <span class="pill light-pill"><span class="live-dot"></span> NEW & ONGOING</span>
-          <h2 id="spotlight-heading">지금,<br>이야기 속으로.</h2>
-          <div id="spotlight-content"><p>최신 연재 작품을 불러오는 중입니다.</p></div>
+    <!-- 01 / NOW -->
+    <section class="page chapter" id="now" data-page="now" aria-labelledby="now-title" hidden>
+      <div class="shell chapter-inner">
+        <div class="chapter-mast"><span>CHAPTER 01</span><span>THE CURRENT STORY</span><span>01 / 06</span></div>
+        <div class="chapter-heading"><div><p class="overline">ON THE PAGE / 2026—27</p><h2 id="now-title">지금 쓰는<br><em>이야기.</em></h2></div><p class="chapter-deck">한 권의 책이 되기 전,<br>지금 진행 중인 이야기의 시간.</p></div>
+        <div class="serial-layout">
+          <div class="serial-cover" aria-label="헤이, 홈 장편소설 타이포그래피"><span class="serial-top">A NOVEL BY KIM SEULGI</span><strong>HEY,<br>HOME<span>.</span></strong><span class="serial-bottom">헤이, 홈 <span>2026—2027</span></span></div>
+          <div class="serial-content" id="serial-content"><p>연재 작품 정보를 불러오는 중입니다.</p></div>
         </div>
+        <div class="subsection-head"><h3>연재 일정</h3><span>SERIAL PUBLICATION</span></div>
+        <div class="timeline" id="serial-timeline"><p>회차 정보를 불러오는 중입니다.</p></div>
+        <nav class="chapter-turn" aria-label="챕터 이동"><a href="#cover" data-go="cover"><span>← PREVIOUS</span><strong>표지와 목차</strong></a><a href="#books" data-go="books" class="next"><span>NEXT CHAPTER →</span><strong>02. 출간한 책</strong></a></nav>
       </div>
     </section>
 
-    <section id="discover" class="discover shell" aria-labelledby="discover-heading">
-      <div class="section-topline"><span>02 / SELECTED STORIES</span><span>THE EDITOR'S PICKS</span></div>
-      <div class="section-intro"><h2 id="discover-heading">쓰는 일의<br><em>여러 장면.</em></h2><p>새로운 소설과 출간한 책, 칼럼과 독자들을 만나는 자리까지.<br>지금의 작업을 골라 담았습니다.</p></div>
-      <div class="editorial-grid">
-        <article class="ed-card ed-book" id="ed-book"><p class="card-loading">대표작을 불러오는 중입니다.</p></article>
-        <article class="ed-card ed-fiction" id="ed-fiction"><p class="card-loading">새 소설을 불러오는 중입니다.</p></article>
-        <a class="ed-card ed-talk" href="#talks"><img src="assets/images/seoul-bookfair-2026.jpg" alt="서울국제도서전에서 관객과 이야기하는 김슬기 소설가" loading="lazy"><span class="ed-talk-overlay"></span><span class="ed-card-top">03 / OUT OF THE BOOK <span>↗</span></span><span class="ed-talk-bottom"><strong>책 밖에서도<br>만나요.</strong><small>강연 · 북토크 · 창작 수업</small></span></a>
-        <article class="ed-card ed-column" id="ed-column"><p class="card-loading">최신 칼럼을 불러오는 중입니다.</p></article>
+    <!-- 02 / BOOKS -->
+    <section class="page chapter" id="books" data-page="books" aria-labelledby="books-title" hidden>
+      <div class="shell chapter-inner">
+        <div class="chapter-mast"><span>CHAPTER 02</span><span>THE BOOKSHELF</span><span>02 / 06</span></div>
+        <div class="chapter-heading"><div><p class="overline">PUBLISHED WORKS</p><h2 id="books-title">책이 된<br><em>이야기들.</em></h2></div><p class="chapter-deck">표지와 제목, 그리고 서로 다른 시기에<br>세상으로 나온 책들.</p></div>
+        <div class="books-grid" id="books-grid"><p>책 정보를 불러오는 중입니다.</p></div>
+        <div class="subsection-head translations-title"><h3>다른 언어로 건너간 이야기</h3><span>TRANSLATED EDITIONS</span></div>
+        <div class="translations-grid" id="translations-grid"></div>
+        <nav class="chapter-turn" aria-label="챕터 이동"><a href="#now" data-go="now"><span>← PREVIOUS</span><strong>01. 지금 쓰는 이야기</strong></a><a href="#writing" data-go="writing" class="next"><span>NEXT CHAPTER →</span><strong>03. 소설과 칼럼</strong></a></nav>
       </div>
     </section>
 
-    <section id="books" class="books-section" aria-labelledby="books-heading">
-      <div class="shell">
-        <div class="section-topline"><span>03 / THE BOOKSHELF</span><span>BOOKS & EDITIONS</span></div>
-        <div class="section-intro books-intro"><h2 id="books-heading">책장을<br><em>넘겨보세요.</em></h2><p>소설과 에세이, 그리고 다른 언어로 건너간 이야기들.</p></div>
-        <div id="book-shelf" class="book-shelf" aria-label="출간 도서"></div>
-        <div class="translations-head"><h3>멀리까지 간 이야기 <span aria-hidden="true">↗</span></h3><p>TRANSLATED EDITIONS</p></div>
-        <div id="translation-shelf" class="translation-shelf"></div>
-      </div>
-    </section>
-
-    <section id="writing" class="writing-section shell" aria-labelledby="writing-heading">
-      <div class="section-topline"><span>04 / WORDS, WORDS, WORDS</span><span>FICTION & COLUMNS</span></div>
-      <div class="section-intro"><h2 id="writing-heading">쓰는 사람의<br><em>다른 페이지.</em></h2><p>장편소설 밖에서 발표한 단편과 일상의 생각들.</p></div>
-      <div class="writing-grid">
-        <div class="writing-panel fiction-panel"><div class="panel-heading"><span class="panel-icon">✳</span><div><span>FICTION</span><h3>단편소설</h3></div></div><div id="fiction-list" class="story-list"></div><a class="list-more" href="preview-archive.html?category=works">전체 소설 보기 ↗</a></div>
-        <div class="writing-panel column-panel"><div class="panel-heading"><span class="panel-icon">↗</span><div><span>ESSAYS & COLUMNS</span><h3>칼럼</h3></div></div><div id="column-list" class="story-list"></div><a class="list-more" href="preview-archive.html?category=writing">칼럼 전체 보기 ↗</a></div>
-      </div>
-    </section>
-
-    <section id="about" class="about-section" aria-labelledby="about-heading">
-      <div class="shell">
-        <div class="section-topline"><span>05 / A LITTLE ABOUT ME</span><span>THE PERSON & THE WORK</span></div>
-        <div class="about-grid">
-          <div class="about-main"><span class="about-kicker">HI THERE, AGAIN <span aria-hidden="true">✳</span></span><h2 id="about-heading">안녕하세요.<br><em>쓰는 사람</em><br>김슬기입니다.</h2><p id="about-bio"></p><div class="about-links"><a id="about-instagram" target="_blank" rel="noopener noreferrer">INSTAGRAM ↗</a><a id="about-blog" target="_blank" rel="noopener noreferrer">BLOG ↗</a></div></div>
-          <figure class="about-image"><img id="about-photo" src="assets/images/bw-profile.jpg" alt="김슬기 작가 사진" loading="lazy"><figcaption>STILL WRITING. ALWAYS CURIOUS.</figcaption></figure>
+    <!-- 03 / WRITING -->
+    <section class="page chapter" id="writing" data-page="writing" aria-labelledby="writing-title" hidden>
+      <div class="shell chapter-inner">
+        <div class="chapter-mast"><span>CHAPTER 03</span><span>FICTION & COLUMNS</span><span>03 / 06</span></div>
+        <div class="chapter-heading"><div><p class="overline">WORDS ON THE PAGE</p><h2 id="writing-title">문장으로<br><em>남긴 것들.</em></h2></div><p class="chapter-deck">장편 바깥의 소설들.<br>그리고 일상에서 건져 올린 생각들.</p></div>
+        <div class="writing-feature" id="writing-feature"></div>
+        <div class="writing-columns">
+          <section aria-labelledby="fiction-heading"><div class="subsection-head"><h3 id="fiction-heading">단편소설</h3><span>FICTION</span></div><div class="editorial-list" id="fiction-list"></div></section>
+          <section aria-labelledby="columns-heading"><div class="subsection-head"><h3 id="columns-heading">칼럼</h3><span>COLUMNS</span></div><div class="editorial-list" id="columns-list"></div></section>
         </div>
-        <div class="credentials-grid">
-          <div class="credential-column"><div class="credential-head"><h3>수상과 선정</h3><span>RECOGNITION</span></div><div id="awards-list" class="credential-list"></div><a class="list-more" href="preview-archive.html?category=awards">수상·선정 전체 보기 ↗</a></div>
-          <div class="credential-column"><div class="credential-head"><h3>필진과 활동</h3><span>EXPERIENCE</span></div><div id="selected-list" class="credential-list"></div></div>
-        </div>
-        <details class="extra-records"><summary>추천사와 다른 활동 보기 <span aria-hidden="true">↗</span></summary><div id="blurbs-list" class="credential-list"></div></details>
+        <nav class="chapter-turn" aria-label="챕터 이동"><a href="#books" data-go="books"><span>← PREVIOUS</span><strong>02. 출간한 책</strong></a><a href="#about" data-go="about" class="next"><span>NEXT CHAPTER →</span><strong>04. 작가 소개</strong></a></nav>
       </div>
     </section>
 
-    <section id="talks" class="talks-section shell" aria-labelledby="talks-heading">
-      <div class="section-topline"><span>06 / LET'S MEET</span><span>OFF THE PAGE</span></div>
-      <div class="section-intro"><h2 id="talks-heading">책 밖에서<br><em>만나는 시간.</em></h2><p>도서관, 학교, 책방과 문화공간에서 독자들과 만나고 함께 소설을 씁니다.</p></div>
-      <figure class="talk-hero"><img src="assets/images/seoul-bookfair-2026.jpg" alt="2026 서울국제도서전 세션에 참여한 김슬기 소설가" loading="lazy"><figcaption>2026 서울국제도서전 · 「익숙한 세계를 뒤집는 재미」 <span>© 서울국제도서전</span></figcaption></figure>
-      <div class="program-grid"><div class="program"><span>01</span><strong>작가와의 만남</strong><p>작품, 소설가의 삶, 창작 이야기</p></div><div class="program"><span>02</span><strong>소설 창작 수업</strong><p>첫 소설 쓰기부터 합평과 퇴고까지</p></div><div class="program"><span>03</span><strong>학교·기관 특강</strong><p>글쓰기와 독립출판, 쓰는 사람의 삶</p></div></div>
-      <div class="talks-bottom"><div><div class="subhead"><h3>함께했던 자리들</h3><span>SELECTED EXPERIENCES</span></div><div id="talk-highlights" class="talk-highlights"></div><details class="talk-history"><summary>전체 강연·수업 기록 보기 <span>+</span></summary><div id="talks-list"></div></details></div><aside class="invite-card"><span>INVITATION OPEN</span><h3>우리,<br>이야기해요!</h3><p>북토크, 소설 창작 수업, 학교·기관 강연을 함께할 수 있습니다.</p><a href="mailto:amsajabooks@naver.com">강연·수업 문의하기 <span aria-hidden="true">↗</span></a></aside></div>
+    <!-- 04 / ABOUT -->
+    <section class="page chapter" id="about" data-page="about" aria-labelledby="about-title" hidden>
+      <div class="shell chapter-inner">
+        <div class="chapter-mast"><span>CHAPTER 04</span><span>BEHIND THE STORIES</span><span>04 / 06</span></div>
+        <div class="chapter-heading"><div><p class="overline">THE PERSON BEHIND THE PAGES</p><h2 id="about-title">안녕하세요.<br><em>김슬기입니다.</em></h2></div><p class="chapter-deck">소설을 쓰는 사람의<br>지금까지의 기록.</p></div>
+        <div class="about-layout"><div class="about-copy"><p class="about-intro" id="about-intro">2024년 《국제신문》 신춘문예로 등단한 소설가입니다.</p><p>소설을 쓰고, 칼럼을 발표하고, 책과 글쓰기를 매개로 독자들과 만납니다.</p><div class="social-links"><a id="about-instagram" href="https://instagram.com/hit_seul" target="_blank" rel="noopener noreferrer">INSTAGRAM ↗</a><a id="about-blog" href="https://blog.naver.com/amsaja_books" target="_blank" rel="noopener noreferrer">BLOG ↗</a></div></div><figure class="about-photo"><img src="assets/images/bw-profile.jpg" alt="김슬기 작가 흑백 프로필 사진" loading="lazy"><figcaption>PORTRAIT / KIM SEULGI</figcaption></figure></div>
+        <div class="record-columns"><section aria-labelledby="awards-heading"><div class="subsection-head"><h3 id="awards-heading">수상과 선정</h3><span>RECOGNITION</span></div><div id="awards-list" class="record-list"></div></section><section aria-labelledby="activities-heading"><div class="subsection-head"><h3 id="activities-heading">주요 활동</h3><span>SELECTED RECORDS</span></div><div id="activities-list" class="record-list"></div></section></div>
+        <details class="extra-details"><summary>수상·선정 전체 보기 <span aria-hidden="true">＋</span></summary><div id="awards-more" class="record-list"></div></details>
+        <details class="extra-details"><summary>추천사 기록 보기 <span aria-hidden="true">＋</span></summary><div id="blurbs-list" class="record-list"></div></details>
+        <nav class="chapter-turn" aria-label="챕터 이동"><a href="#writing" data-go="writing"><span>← PREVIOUS</span><strong>03. 소설과 칼럼</strong></a><a href="#encounters" data-go="encounters" class="next"><span>NEXT CHAPTER →</span><strong>05. 강연과 만남</strong></a></nav>
+      </div>
     </section>
 
-    <section id="press" class="press-section shell" aria-labelledby="press-heading">
-      <div class="section-topline"><span>07 / IN THE NEWS</span><span>ARTICLES & INTERVIEWS</span></div>
-      <div class="press-head"><h2 id="press-heading">이야기를 전한 곳.</h2><a href="preview-archive.html?category=press">기사·인터뷰 전체 보기 ↗</a></div>
-      <div id="press-list" class="press-list"></div>
+    <!-- 05 / ENCOUNTERS -->
+    <section class="page chapter" id="encounters" data-page="encounters" aria-labelledby="encounters-title" hidden>
+      <div class="shell chapter-inner">
+        <div class="chapter-mast"><span>CHAPTER 05</span><span>OFF THE PAGE</span><span>05 / 06</span></div>
+        <div class="chapter-heading"><div><p class="overline">MEETINGS & CONVERSATIONS</p><h2 id="encounters-title">책 밖에서<br><em>만나는 시간.</em></h2></div><p class="chapter-deck">도서관과 학교, 책방에서<br>이야기를 나누고 함께 씁니다.</p></div>
+        <figure class="event-photo"><img src="assets/images/seoul-bookfair-2026.jpg" alt="2026 서울국제도서전에서 독자들과 만나는 김슬기 작가" loading="lazy"><figcaption><span>2026 SEOUL INTERNATIONAL BOOK FAIR</span><span>© 서울국제도서전</span></figcaption></figure>
+        <div class="encounter-layout"><section aria-labelledby="highlights-heading"><div class="subsection-head"><h3 id="highlights-heading">주요 강연과 수업</h3><span>SELECTED EVENTS</span></div><div id="talk-highlights" class="record-list"></div></section><aside class="contact-aside"><span class="overline">WORK TOGETHER</span><h3>함께할<br>이야기가<br>있다면.</h3><p>북토크, 소설 창작 수업, 학교·기관 강연을 제안해 주세요.</p><a id="contact-email" href="mailto:amsajabooks@naver.com">amsajabooks@naver.com ↗</a></aside></div>
+        <details class="extra-details"><summary>전체 강연·수업 기록 보기 <span aria-hidden="true">＋</span></summary><div id="talks-all" class="record-list"></div></details>
+        <div class="subsection-head press-heading"><h3>기사와 인터뷰</h3><span>IN THE PRESS</span></div><div id="press-list" class="editorial-list"></div><a class="under-link" href="#archive" data-go="archive">전체 기사·인터뷰는 아카이브에서 보기 ↗</a>
+        <nav class="chapter-turn" aria-label="챕터 이동"><a href="#about" data-go="about"><span>← PREVIOUS</span><strong>04. 작가 소개</strong></a><a href="#archive" data-go="archive" class="next"><span>NEXT CHAPTER →</span><strong>06. 전체 기록</strong></a></nav>
+      </div>
     </section>
 
-    <section id="contact" class="contact-section" aria-labelledby="contact-heading"><div class="shell contact-inner"><span class="contact-overline">08 / NEXT CHAPTER</span><h2 id="contact-heading">다음 이야기는<br><em>어디서 만날까요?</em></h2><a class="contact-email" id="contact-email" href="mailto:amsajabooks@naver.com">amsajabooks@naver.com <span aria-hidden="true">↗</span></a><div class="contact-actions"><a id="social-instagram" target="_blank" rel="noopener noreferrer">INSTAGRAM ↗</a><a id="social-blog" target="_blank" rel="noopener noreferrer">BLOG ↗</a><a href="preview-archive.html">COMPLETE ARCHIVE ↗</a></div><span class="contact-deco" aria-hidden="true">✳</span></div></section>
+    <!-- 06 / ARCHIVE -->
+    <section class="page chapter" id="archive" data-page="archive" aria-labelledby="archive-title" hidden>
+      <div class="shell chapter-inner">
+        <div class="chapter-mast"><span>CHAPTER 06</span><span>COMPLETE INDEX</span><span>06 / 06</span></div>
+        <div class="chapter-heading"><div><p class="overline">ALL THE WORK, IN ONE PLACE</p><h2 id="archive-title">기록의<br><em>목차.</em></h2></div><p class="chapter-deck">책, 글, 강연, 번역과 기사까지.<br>원하는 기록을 찾아보세요.</p></div>
+        <div class="archive-tools"><label class="archive-search"><span class="sr-only">기록 검색</span><input id="archive-search" type="search" placeholder="제목, 매체, 기관명 검색" autocomplete="off"><span aria-hidden="true">⌕</span></label><div class="archive-filters" id="archive-filters" role="group" aria-label="기록 분류"><button type="button" data-filter="전체" aria-pressed="true">전체</button><button type="button" data-filter="작품" aria-pressed="false">작품</button><button type="button" data-filter="칼럼" aria-pressed="false">칼럼</button><button type="button" data-filter="강연" aria-pressed="false">강연</button><button type="button" data-filter="수상" aria-pressed="false">수상·선정</button><button type="button" data-filter="기사" aria-pressed="false">기사·인터뷰</button><button type="button" data-filter="번역" aria-pressed="false">번역</button><button type="button" data-filter="추천사" aria-pressed="false">추천사</button></div></div>
+        <p class="archive-count" id="archive-count" aria-live="polite">기록을 불러오는 중입니다.</p>
+        <div id="archive-list" class="archive-list"></div>
+        <nav class="chapter-turn" aria-label="챕터 이동"><a href="#encounters" data-go="encounters"><span>← PREVIOUS</span><strong>05. 강연과 만남</strong></a><a href="#cover" data-go="cover" class="next"><span>BACK TO COVER →</span><strong>표지와 목차</strong></a></nav>
+      </div>
+    </section>
   </main>
-  <footer class="site-footer shell"><a href="#top" class="footer-logo">KIM SEULGI <span>✳</span></a><p>FICTION · NONFICTION · EVERYTHING IN BETWEEN</p><span id="updated"></span><a href="#top" class="back-top">BACK TO TOP ↑</a></footer>
+  <footer class="site-footer"><div class="shell footer-inner"><span>KIM SEULGI<span class="accent">.</span></span><span>FICTION · NONFICTION · EVERYTHING IN BETWEEN</span><span id="updated">© 2026</span></div></footer>
 </body>
 </html>
