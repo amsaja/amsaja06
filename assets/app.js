@@ -81,6 +81,25 @@ async function renderSite() {
       $("now").hidden = true;
     }
 
+
+    // Magazine-style editorial cards. Data comes from works.json.
+    const magazineBook = (works.books || []).find(x => x.featured && x.cover) || (works.books || []).find(x => x.cover);
+    if (magazineBook) {
+      $("magazine-book").innerHTML = `<a class="magazine-book-link" href="${magazineBook.url || "#work"}" ${magazineBook.url ? 'target="_blank" rel="noopener"' : ""}>
+        <span class="magazine-card-label">01 / ON THE SHELF <span aria-hidden="true">↗</span></span>
+        <span class="magazine-book-image"><img src="${magazineBook.cover}" alt="${magazineBook.title} 책 표지" loading="lazy"></span>
+        <span class="magazine-book-info"><span class="magazine-book-category">${magazineBook.type} · ${magazineBook.year}</span><strong>『${magazineBook.title}』</strong><span>책 보러 가기 ↗</span></span>
+      </a>`;
+    }
+    const latestFiction = (works.short_fiction || []).find(x => x.url) || (works.short_fiction || [])[0];
+    if (latestFiction) {
+      $("magazine-fiction").innerHTML = `<a class="magazine-fiction-link" href="${latestFiction.url || "#work"}" ${latestFiction.url ? 'target="_blank" rel="noopener"' : ""}>
+        <span class="magazine-card-label">02 / JUST PUBLISHED <span aria-hidden="true">↗</span></span>
+        <span class="magazine-fiction-symbol" aria-hidden="true">“</span>
+        <span class="magazine-fiction-info"><span>NEW FICTION · ${latestFiction.year}</span><strong>「${latestFiction.title}」</strong><small>${latestFiction.publication || ""}</small><span class="magazine-card-cta">작품 읽기 ↗</span></span>
+      </a>`;
+    }
+
     // 소개
     $("name").textContent = profile.name_ko;
     $("roles").textContent = profile.roles;
@@ -161,14 +180,22 @@ async function renderSite() {
       </div>`;
     }).join("");
 
-    // 단행본
-    $("books").innerHTML = (works.books || []).map(x => row({
-      year:x.year,
-      title:x.title,
-      sub:x.publisher,
-      right:x.type,
-      url:x.url
-    })).join("");
+    // 단행본: 새 책은 works.json에 cover, url 등을 추가하면 카드로 자동 노출
+    const existingBookCovers = {
+      "내가 좋아하는 것들, 소설": "assets/images/book-likes.jpg",
+      "금요일 퇴사 화요일 몽골": "assets/images/book-mongol.jpg"
+    };
+    $("books").innerHTML = (works.books || []).map(x => {
+      const cover = x.cover || existingBookCovers[x.title] || "";
+      const tag = x.url ? "a" : "div";
+      const href = x.url ? ` href="${x.url}" target="_blank" rel="noopener"` : "";
+      return `<${tag} class="book-shelf-card"${href}>
+        <span class="book-shelf-cover">${cover ? `<img src="${cover}" alt="${x.title} 표지" loading="lazy">` : `<span class="book-shelf-placeholder" aria-hidden="true">BOOK<br>✳</span>`}</span>
+        <span class="book-shelf-meta">${x.type} · ${x.year}</span>
+        <strong>『${x.title}』</strong>
+        <span class="book-shelf-publisher">${x.publisher || ""}${x.url ? " ↗" : ""}</span>
+      </${tag}>`;
+    }).join("");
 
     // 해외 번역판
     $("translations-list").innerHTML = translations.map(x => row({
