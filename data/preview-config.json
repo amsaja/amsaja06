@@ -1,0 +1,11 @@
+{
+  "hero_photo": "assets/images/profile.jpg",
+  "about_photo": "assets/images/bw-profile.jpg",
+  "talk_photo": "assets/images/seoul-bookfair-2026.jpg",
+  "featured_book": "강하고 아름다운 할머니가 되고 싶어",
+  "featured_fiction": "웰컴 홈, 마이 프레젠트",
+  "book_covers": {
+    "내가 좋아하는 것들, 소설": "assets/images/book-likes.jpg",
+    "금요일 퇴사 화요일 몽골": "assets/images/book-mongol.jpg"
+  }
+}
