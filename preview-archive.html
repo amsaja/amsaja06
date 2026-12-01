@@ -2,48 +2,46 @@
 <html lang="ko">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="김슬기 소설가의 작품, 수상, 번역, 칼럼, 강연, 기사와 인터뷰 전체 활동 기록을 검색합니다.">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="아카이브 | 김슬기">
-  <meta property="og:description" content="김슬기 소설가의 작품과 활동을 연도 및 분야별로 검색할 수 있는 아카이브.">
-  <meta property="og:url" content="https://amsaja.github.io/amsaja06/preview-archive.html">
-  <title>아카이브 | 김슬기 미리보기</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="소설가 김슬기의 전체 작품, 강연, 칼럼, 번역, 기사와 인터뷰를 검색할 수 있는 아카이브 미리보기.">
   <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#f5f3eb">
+  <title>Archive — 김슬기 | 리디자인 미리보기</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/preview-style.css?v=2026120105">
+  <link rel="stylesheet" href="assets/preview-v2.css?v=2026120101">
+  <script src="assets/archive.js?v=2026120103" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#archive">아카이브 검색으로 바로가기</a>
-  <div class="top-ribbon" aria-hidden="true"><span>EVERY STORY HAS A PLACE ✳ EVERY STORY HAS A PLACE ✳ EVERY STORY HAS A PLACE ✳</span></div>
-  <main class="site archive-page">
-    <div class="site-masthead">
-      <a class="brand" href="preview.html">KIM SEULGI<span class="brand-mark">✳</span></a>
-      <nav class="masthead-links" aria-label="주요 메뉴"><a href="preview.html#featured">작품</a><a href="preview.html#talks">강연</a><a href="preview-archive.html" aria-current="page">아카이브</a><a class="nav-contact" href="mailto:amsajabooks@naver.com">CONTACT ↗</a></nav>
+  <a class="skip-link" href="#archive">아카이브 검색으로 건너뛰기</a>
+  <div class="preview-ribbon"><span>DESIGN PREVIEW · 새로운 작가 홈페이지 시안</span><a href="index.html">기존 홈페이지 ↗</a></div>
+  <header class="site-header" id="top">
+    <div class="shell header-inner">
+      <a class="wordmark" href="preview.html" aria-label="김슬기 미리보기 메인으로"><span class="wordmark-dot" aria-hidden="true"></span>KIM SEULGI<span class="wordmark-plus" aria-hidden="true">✳</span></a>
+      <nav class="desktop-nav" aria-label="주요 메뉴"><a href="preview.html#spotlight">NOW</a><a href="preview.html#books">BOOKS</a><a href="preview.html#writing">WRITING</a><a href="preview.html#about">ABOUT</a><a href="preview.html#talks">TALKS</a></nav>
+      <a class="header-contact" href="mailto:amsajabooks@naver.com">CONTACT <span aria-hidden="true">↗</span></a>
+      <details class="mobile-menu">
+        <summary aria-label="메뉴 열기"><span></span><span></span><span class="sr-only">메뉴</span></summary>
+        <nav aria-label="모바일 메뉴"><a href="preview.html#spotlight">지금 읽는 작품</a><a href="preview.html#books">책과 번역</a><a href="preview.html#writing">소설과 칼럼</a><a href="preview.html#about">작가 소개</a><a href="preview.html#talks">강연과 수업</a><a href="preview.html#contact">연락하기</a></nav>
+      </details>
     </div>
-    <header class="archive-page-head">
-      <a class="archive-back" href="preview.html">← 김슬기 홈페이지</a>
-      <p class="eyebrow">Complete Archive</p>
-      <h1>Archive</h1>
-      <p>작품 발표, 수상과 선정, 해외 번역, 강연과 수업, 칼럼, 기사와 인터뷰를 한곳에서 찾아볼 수 있습니다.</p>
-    </header>
+  </header>
+  <main class="shell archive-page">
+    <div class="archive-page-head">
+      <a class="archive-back" href="preview.html">← 홈페이지로 돌아가기</a>
+      <p class="eyebrow">ALL THE STORIES, IN ONE PLACE</p>
+      <h1>Archive<span style="color:var(--coral)">.</span></h1>
+      <p>책, 소설, 칼럼, 수상과 선정, 해외 번역, 강연과 수업, 기사와 인터뷰까지. 모든 기록을 한곳에서 찾아보세요.</p>
+    </div>
     <section id="archive" class="archive-section">
       <div class="archive-tools">
-        <label class="archive-search">
-          <span class="sr-only">아카이브 검색</span>
-          <input id="archive-query" type="search" placeholder="제목, 기관, 매체 검색" autocomplete="off">
-        </label>
-        <div id="archive-filters" class="archive-filters" aria-label="분야 선택"></div>
+        <label class="archive-search"><span class="sr-only">아카이브 검색</span><input id="archive-query" type="search" placeholder="제목, 기관, 매체를 검색하세요" autocomplete="off"></label>
+        <div id="archive-filters" class="archive-filters" aria-label="분야별 필터"></div>
       </div>
       <p id="archive-status" class="archive-status" aria-live="polite">기록을 불러오는 중입니다.</p>
       <div id="archive-list" class="archive-list"></div>
     </section>
-    <footer>
-      <span>© Kim Seulgi</span>
-      <span id="updated"></span>
-      <a href="preview.html">메인으로 돌아가기 ↑</a>
-    </footer>
+    <footer class="site-footer"><a href="preview.html" class="footer-logo">KIM SEULGI <span>✳</span></a><p>FICTION · NONFICTION · EVERYTHING IN BETWEEN</p><span id="updated"></span><a href="#top" class="back-top">BACK TO TOP ↑</a></footer>
   </main>
-  <script src="assets/archive.js?v=2026120103"></script>
+  <script>document.querySelectorAll('.mobile-menu nav a').forEach(a=>a.addEventListener('click',()=>{const d=a.closest('details');if(d)d.open=false;}));</script>
 </body>
 </html>
