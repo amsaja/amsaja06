@@ -965,3 +965,86 @@ footer{border-top:2px solid var(--ink);padding:26px 0 35px}
  .profile-photo{width:76px}
  .profile .focus,.profile .location{max-width:calc(100% - 90px)}
 }
+
+/* ================================================================
+   THE EDITORIAL GRID — photo-led magazine treatment
+   ================================================================ */
+.magazine-section{padding:clamp(65px,9vw,118px) 0 76px;border:0}
+.magazine-intro{display:flex;align-items:end;justify-content:space-between;gap:35px;margin-bottom:30px}
+.magazine-eyebrow{margin:0 0 17px;font:900 11px/1.4 system-ui,sans-serif;letter-spacing:.14em;color:var(--blue)}
+.magazine-eyebrow span{color:var(--accent);font-size:19px;margin-left:7px}
+.magazine-intro h2{font:900 clamp(38px,5.6vw,74px)/1.18 "Apple SD Gothic Neo",system-ui,sans-serif;letter-spacing:-.085em;margin:0}
+.magazine-intro h2 span{color:var(--accent)}
+.magazine-deck{font-size:14px;line-height:1.85;max-width:275px;margin:0 0 7px;color:var(--muted)}
+.magazine-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);grid-template-rows:repeat(2,minmax(225px,1fr));gap:16px;min-height:680px}
+.magazine-tile{position:relative;display:block;min-width:0;overflow:hidden;border-radius:18px;isolation:isolate}
+.magazine-tile a{color:inherit;text-decoration:none}
+.magazine-book{grid-row:1/3;background:#d6e87d;color:var(--ink)}
+.magazine-book-link{display:flex;flex-direction:column;height:100%;min-height:680px;padding:clamp(24px,3vw,37px)}
+.magazine-card-label{display:flex;align-items:center;justify-content:space-between;font:900 11px/1.3 system-ui,sans-serif;letter-spacing:.1em}
+.magazine-card-label>span{font-size:21px;line-height:.7}
+.magazine-book-image{display:flex;flex:1;align-items:center;justify-content:center;min-height:300px;padding:28px 0}
+.magazine-book-image img{display:block;max-width:min(62%,270px);max-height:380px;object-fit:contain;transform:rotate(-8deg);box-shadow:18px 22px 0 rgba(32,34,30,.14),20px 30px 45px rgba(0,0,0,.13);transition:transform .3s ease}
+.magazine-book:hover img{transform:rotate(-3deg) translateY(-8px)}
+.magazine-book-info{display:flex;flex-direction:column;gap:8px}
+.magazine-book-category{font-size:12px;font-weight:750}
+.magazine-book-info strong{font-size:clamp(26px,3.2vw,41px);line-height:1.2;letter-spacing:-.065em;max-width:440px}
+.magazine-book-info>span:last-child{font-size:12px;font-weight:800;margin-top:9px}
+.magazine-fiction{background:var(--accent);color:#fff}
+.magazine-fiction-link{display:flex;flex-direction:column;justify-content:space-between;height:100%;padding:clamp(22px,3vw,34px)}
+.magazine-fiction-symbol{position:absolute;top:12%;right:3%;font:900 250px/.8 Georgia,serif;opacity:.2;pointer-events:none;transform:rotate(13deg)}
+.magazine-fiction-info{position:relative;z-index:1;display:flex;flex-direction:column;gap:9px}
+.magazine-fiction-info>span:first-child{font:800 11px/1.4 system-ui,sans-serif;letter-spacing:.08em}
+.magazine-fiction-info strong{font-size:clamp(27px,3.2vw,45px);line-height:1.18;letter-spacing:-.075em}
+.magazine-fiction-info small{font-size:12px;opacity:.85}
+.magazine-card-cta{display:inline-flex;align-self:flex-start;border-bottom:1px solid currentColor;padding-bottom:3px;margin-top:8px;font-size:12px;font-weight:800}
+.magazine-talk{background:#20221e;color:#fff}
+.magazine-talk img{display:block;width:100%;height:100%;object-fit:cover;position:absolute;inset:0;filter:saturate(.88);transition:transform .3s}
+.magazine-talk:hover img{transform:scale(1.04)}
+.magazine-talk-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.32),rgba(0,0,0,.06) 35%,rgba(0,0,0,.78));pointer-events:none}
+.magazine-talk-content{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;padding:clamp(22px,3vw,34px)}
+.magazine-talk-content strong{font-size:clamp(25px,3vw,39px);line-height:1.2;letter-spacing:-.06em;margin-top:auto}
+.magazine-talk-content .magazine-card-cta{margin-top:14px}
+.book-shelf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:22px 0 50px}
+.book-shelf-card{display:flex;flex-direction:column;gap:6px;padding:20px 19px 22px;background:var(--paper);border:1px solid var(--line);border-radius:16px;min-width:0;transition:transform .2s,box-shadow .2s}
+.book-shelf-card:hover{transform:translateY(-4px);box-shadow:0 10px 25px rgba(0,0,0,.07);text-decoration:none}
+.book-shelf-cover{display:flex;align-items:center;justify-content:center;height:240px;background:#f0eee5;border-radius:10px;margin-bottom:15px;padding:20px}
+.book-shelf-cover img{max-width:100%;max-height:100%;object-fit:contain;box-shadow:8px 11px 0 rgba(0,0,0,.07)}
+.book-shelf-placeholder{font:900 30px/1.2 system-ui,sans-serif;color:var(--accent);text-align:center}
+.book-shelf-meta{font-size:11px;color:var(--blue);font-weight:800}
+.book-shelf-card strong{font-size:clamp(15px,1.8vw,20px);letter-spacing:-.045em;line-height:1.4}
+.book-shelf-publisher{font-size:12px;color:var(--muted);margin-top:auto}
+.floating-guide[hidden]{display:none!important}
+@media(max-width:900px){
+ .magazine-grid{min-height:580px;grid-template-rows:repeat(2,minmax(190px,1fr))}
+ .magazine-book-link{min-height:580px}
+ .magazine-book-image{min-height:200px}
+ .book-shelf-cover{height:190px}
+}
+@media(max-width:700px){
+ .magazine-section{padding:56px 0 55px}
+ .magazine-intro{display:block;margin-bottom:22px}
+ .magazine-intro h2{font-size:clamp(34px,8vw,54px)}
+ .magazine-deck{margin:17px 0 0;font-size:13px}
+ .magazine-grid{grid-template-columns:1fr;grid-template-rows:auto;min-height:0;gap:12px}
+ .magazine-book{grid-row:auto}
+ .magazine-book-link{min-height:480px;padding:23px}
+ .magazine-book-image{min-height:280px}
+ .magazine-book-image img{max-height:270px;max-width:60%}
+ .magazine-book-info strong{font-size:30px}
+ .magazine-fiction{min-height:265px}
+ .magazine-talk{min-height:265px}
+ .magazine-fiction-info strong{font-size:32px}
+ .magazine-talk-content strong{font-size:31px}
+ .book-shelf{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .book-shelf-card{padding:12px}
+ .book-shelf-cover{height:170px;padding:12px}
+ .book-shelf-card strong{font-size:15px}
+}
+@media(max-width:420px){
+ .magazine-book-link{min-height:440px}
+ .magazine-book-image{min-height:240px}
+ .magazine-book-info strong{font-size:27px}
+ .book-shelf-cover{height:140px}
+ .book-shelf-card{padding:10px}
+}
