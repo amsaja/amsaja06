@@ -5,14 +5,27 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="description" content="소설가 김슬기 공식 홈페이지. 작품, 수상·선정, 번역, 칼럼, 강연, 기사와 인터뷰 아카이브.">
   <title>김슬기 | Kim Seulgi</title>
-  <link rel="stylesheet" href="assets/style.css?v=2026120102">
+  <link rel="stylesheet" href="assets/style.css?v=2026120103">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 </head>
 <body>
+  <a class="skip-link" href="#featured">본문으로 바로가기</a>
+  <div class="top-ribbon" aria-hidden="true"><span>STORIES ARE ALIVE ✳ STORIES ARE ALIVE ✳ STORIES ARE ALIVE ✳ STORIES ARE ALIVE ✳</span></div>
   <main class="site">
+    <div class="site-masthead">
+      <a class="brand" href="#top" aria-label="김슬기 홈페이지 처음으로">KIM SEULGI<span class="brand-mark">✳</span></a>
+      <nav class="masthead-links" aria-label="주요 메뉴">
+        <a href="#featured">작품</a>
+        <a href="#talks">강연</a>
+        <a href="archive.html">아카이브 <span aria-hidden="true">↗</span></a>
+        <a class="nav-contact" href="mailto:amsajabooks@naver.com">CONTACT ↗</a>
+      </nav>
+    </div>
     <header class="profile" id="top">
       <div class="profile-copy">
-        <h1 id="name"></h1>
+        <p class="hero-eyebrow"><span class="sparkle" aria-hidden="true">✳</span> HELLO, I'M A NOVELIST</p>
+        <h1><span id="name"></span><span class="hero-name-en">KIM SEULGI</span></h1>
+        <p class="hero-statement">이야기는 계속된다<span aria-hidden="true">!</span></p>
         <p class="role" id="roles"></p>
         <p class="summary" id="summary"></p>
         <p class="focus" id="focus"></p>
@@ -25,8 +38,14 @@
           <p><span>Blog</span><a id="blog" target="_blank" rel="noopener">amsaja_books ↗</a></p>
         </div>
       </div>
-      <figure class="profile-photo"><img src="assets/images/profile.jpg" alt="소설가 김슬기"></figure>
+      <figure class="profile-photo"><img src="assets/images/profile.jpg" alt="소설가 김슬기" fetchpriority="high"><figcaption>WRITING, LIVING, REWRITING. <span aria-hidden="true">↗</span></figcaption></figure>
     </header>
+
+    <div class="hero-bottom"><span>SCROLL TO EXPLORE</span><span aria-hidden="true">↓</span><span>SEOUL · SOUTH KOREA</span></div>
+    <section id="now" class="now-section" aria-label="현재 발표 중인 작품">
+      <div class="now-intro"><span class="now-dot" aria-hidden="true"></span> NOW ON THE PAGE</div>
+      <div id="now-feature"></div>
+    </section>
 
     <nav class="section-nav" aria-label="페이지 목차">
       <a href="#featured">대표작</a>
@@ -41,6 +60,7 @@
     </nav>
 
     <section id="featured" class="featured-works">
+      <div class="section-kicker">01 / READ MY STORIES</div>
       <div class="section-heading featured-heading">
         <h2>Featured Works</h2>
         <span>주요 작품과 기록</span>
@@ -48,12 +68,12 @@
       <div id="featured-list"></div>
     </section>
 
-    <section id="selected">
+    <section id="selected"><div class="section-kicker">02 / A LITTLE ABOUT ME</div>
       <h2>필진 및 활동</h2>
       <div id="selected-list" class="rows"></div>
     </section>
 
-    <section id="work">
+    <section id="work"><div class="section-kicker">03 / ALL THE WRITING</div>
       <h2>작품</h2>
       <h3>장편소설 · 웹진 발표</h3>
       <div id="serial-novels" class="rows"></div>
@@ -65,21 +85,21 @@
       <div id="short-fiction" class="rows"></div>
     </section>
 
-    <section id="awards">
+    <section id="awards"><div class="section-kicker">04 / MILESTONES</div>
       <h2>수상 및 선정</h2>
       <div id="awards-list" class="rows"></div>
     </section>
-<section id="blurbs">
+<section id="blurbs"><div class="section-kicker">05 / IN GOOD COMPANY</div>
       <h2>추천사</h2>
       <div id="blurbs-list" class="rows"></div>
     </section>
 
-    <section id="column">
+    <section id="column"><div class="section-kicker">06 / LITTLE THOUGHTS</div>
       <h2>칼럼</h2>
       <div id="columns-list" class="rows"></div>
     </section>
 
-    <section id="talks">
+    <section id="talks"><div class="section-kicker">07 / LET'S MEET</div>
       <h2>강연과 수업</h2>
       <figure class="talk-photo">
         <img src="assets/images/seoul-bookfair-2026.jpg" alt="2026 서울국제도서전 세션에서 이야기하는 김슬기 소설가">
@@ -122,13 +142,13 @@
       </div>
     </section>
 
-    <section id="press">
+    <section id="press"><div class="section-kicker">08 / IN THE NEWS</div>
       <h2>기사와 인터뷰</h2>
       <div id="press-list" class="rows press-rows"></div>
       <a class="section-more" href="archive.html?category=press">기사와 인터뷰 전체 보기 <span aria-hidden="true">↗</span></a>
     </section>
 
-    <section id="archive" class="archive-portal">
+    <section id="archive" class="archive-portal"><div class="section-kicker">09 / THE WHOLE STORY</div>
       <div class="section-heading">
         <h2>아카이브</h2>
         <span>Complete Archive</span>
@@ -142,7 +162,7 @@
       </a>
     </section>
 
-    <section id="social">
+    <section id="social"><div class="section-kicker">10 / SAY HELLO</div>
       <h2>SNS</h2>
       <p class="social-links"><a id="social-instagram" target="_blank" rel="noopener">인스타그램 ↗</a><a id="social-blog" target="_blank" rel="noopener">네이버 블로그 ↗</a></p>
     </section>
@@ -165,7 +185,7 @@
         <a href="#work">작품</a>
         <a href="#selected">필진 및 활동</a>
         <a href="#awards">수상·선정</a>
-        <a href="#talks">강연 지도</a>
+        <a href="#talks">강연과 수업</a>
         <a href="#column">칼럼</a>
         <a href="#press">기사·인터뷰</a>
         <a href="archive.html">전체 아카이브</a>
@@ -177,6 +197,6 @@
       <span>둘러보기</span>
     </button>
   </aside>
-  <script src="assets/app.js?v=2026120102"></script>
+  <script src="assets/app.js?v=2026120103"></script>
 </body>
 </html>
