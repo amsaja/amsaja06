@@ -109,7 +109,7 @@ function renderTalks(talks) {
       <span>${escapeHTML(item.title)}${item.detail ? `<br><small>${escapeHTML(item.detail)}</small>` : ""}</span></div>`).join("")}</div>`).join(""));
 }
 function renderPress(press) {
-  set("press-list",press.map(item=>linkedCard("press-item",item.url,`<time>${escapeHTML(item.date || "")}</time>
+  set("press-list",press.slice(0,5).map(item=>linkedCard("press-item",item.url,`<time>${escapeHTML(item.date || "")}</time>
     <span><strong>${escapeHTML(item.title)}</strong><small>${text(item.source,item.type)}</small></span>
     <span class="press-action">${safeLink(item.url) ? "↗" : ""}</span>`)).join(""));
 }
