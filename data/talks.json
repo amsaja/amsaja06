@@ -8,32 +8,40 @@
         "place": "의왕시 중앙도서관(책마루)",
         "title": "『강하고 아름다운 할머니가 되고 싶어』 작가와의 만남",
         "detail": "제3회 독서동아리 한마당 · 2026.10.31. 14:00–16:00",
-        "region": "경기"
+        "region": "경기",
+        "highlight_order": 3
       },
       {
         "year": "2026",
         "place": "대구 달서영어도서관",
         "title": "『강하고 아름다운 할머니가 되고 싶어』 작가와의 만남",
         "detail": "강하고 아름다운 소설을 쓰고 싶어서",
-        "region": "대구"
+        "region": "대구",
+        "highlight_order": 4
       },
       {
         "place": "2026 서울국제도서전",
         "title": "「익숙한 세계를 뒤집는 재미」 세션",
         "detail": "",
-        "region": "서울"
+        "region": "서울",
+        "year": "2026",
+        "highlight_order": 1
       },
       {
         "place": "인천광역시교육청중앙도서관",
         "title": "중앙저자학교(초급) 「나의 첫 짧은 소설 쓰기」",
         "detail": "7회",
-        "region": "인천"
+        "region": "인천",
+        "year": "2026",
+        "highlight_order": 2
       },
       {
         "place": "인천광역시교육청중앙도서관",
         "title": "중앙저자학교(고급) 「서로고침: 예비작가를 위한 합평 및 퇴고 특강」",
         "detail": "2회",
-        "region": "인천"
+        "region": "인천",
+        "year": "2026",
+        "highlight_order": 2
       },
       {
         "place": "양주 고암작은도서관",
@@ -70,7 +78,8 @@
         "place": "의정부 송양고등학교",
         "title": "「쓰는 나, 만드는 나」 2026 — 소설 쓰기와 독립 출판",
         "detail": "강연",
-        "region": "경기"
+        "region": "경기",
+        "highlight_order": 5
       },
       {
         "year": "2025",
