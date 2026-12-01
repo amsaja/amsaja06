@@ -87,9 +87,59 @@ async function renderSite() {
       right:x.type || ""
     })).join("");
 
-    // 대표작: 책별 소개, 성과와 번역을 한곳에 연결
+
+    // Featured Works: 연재 장편을 첫 번째 대표작으로 소개하고 기존 출간 도서는 그대로 유지
+    const featuredEscape = value => String(value ?? "").replace(/[&<>"']/g, ch => ({
+      "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;"
+    }[ch]));
+    const featuredURL = url => /^https?:\/\//i.test(String(url || "")) ? String(url) : "";
+    const featuredSerials = (works.serial_novels || []).filter(x => x.featured !== false);
+    const featuredSerialHTML = featuredSerials.map((novel, index) => {
+      const episodes = novel.episodes || [];
+      const schedule = novel.schedule?.length ? novel.schedule : episodes;
+      const latestEpisode = [...episodes].reverse().find(e => featuredURL(e.url));
+      const romanTitle = novel.english_title || "Hej, Home";
+      const romanParts = romanTitle.split(/,\s*/);
+      const romanCover = romanParts.length === 2
+        ? featuredEscape(romanParts[0]) + ",<br>" + featuredEscape(romanParts[1])
+        : featuredEscape(romanTitle);
+      return `<article class="featured-entry featured-serial-entry">
+        <div class="featured-serial-art" role="img" aria-label="장편소설 ${featuredEscape(novel.title)}의 영문 제목 ${featuredEscape(romanTitle)}">
+          <span class="featured-serial-art-top">A NOVEL IN PROGRESS</span>
+          <strong>${romanCover}</strong>
+          <span class="featured-serial-art-bottom">KIM SEULGI <span>2026—27</span></span>
+        </div>
+        <div class="featured-copy">
+          <div class="featured-serial-labels">
+            <span class="eyebrow">Featured Work ${String(index + 1).padStart(2, "0")} · ${featuredEscape(novel.type || "장편소설")}</span>
+            <span class="featured-serial-status"><span aria-hidden="true"></span>${featuredEscape(novel.status || "연재 중")}</span>
+          </div>
+          <h3>「${featuredEscape(novel.title)}」<small>${featuredEscape(romanTitle)}</small></h3>
+          <p class="featured-meta">${[novel.publication, novel.period].filter(Boolean).map(featuredEscape).join(" · ")}</p>
+          <p class="featured-note">${featuredEscape(novel.description || "")}</p>
+          ${novel.award ? `<p class="featured-serial-award">${featuredEscape(novel.award)}</p>` : ""}
+          <div class="featured-serial-schedule">
+            <h4>연재 일정 <span>3회 연재</span></h4>
+            <ol>
+              ${schedule.map(item => {
+                const published = episodes.find(e => e.label === item.label || e.date === item.date);
+                const url = featuredURL(published?.url);
+                const isoDate = String(item.date || "").replace(/\./g, "-");
+                return `<li>
+                  <span class="featured-serial-episode">${featuredEscape(item.label)}</span>
+                  <time datetime="${featuredEscape(isoDate)}">${featuredEscape(item.date)}</time>
+                  ${url ? `<a href="${featuredEscape(url)}" target="_blank" rel="noopener noreferrer">읽기 ↗</a>` : `<span class="featured-serial-upcoming">공개 예정</span>`}
+                </li>`;
+              }).join("")}
+            </ol>
+          </div>
+          ${latestEpisode ? `<a class="featured-serial-primary" href="${featuredEscape(latestEpisode.url)}" target="_blank" rel="noopener noreferrer">${featuredEscape(latestEpisode.label)} 연재 읽기 <span aria-hidden="true">↗</span></a>` : ""}
+        </div>
+      </article>`;
+    }).join("");
+
     const featuredBooks = (works.books || []).filter(x => x.featured);
-    $("featured-list").innerHTML = featuredBooks.map((book, index) => {
+    $("featured-list").innerHTML = featuredSerialHTML + featuredBooks.map((book, index) => {
       const records = awards.filter(x => x.work_title === book.title);
       const editions = translations.filter(x => x.original_title === book.title);
       return `<article class="featured-entry">
@@ -97,7 +147,7 @@ async function renderSite() {
           <img src="${book.cover}" alt="${book.type} ${book.title} 표지">
         </figure>
         <div class="featured-copy">
-          <span class="eyebrow">Featured Work ${String(index + 1).padStart(2, "0")} · ${book.type}</span>
+          <span class="eyebrow">Featured Work ${String(featuredSerials.length + index + 1).padStart(2, "0")} · ${book.type}</span>
           <h3>『${book.title}』</h3>
           <p class="featured-meta">${[book.year, book.publisher].filter(Boolean).join(" · ")}</p>
           <p class="featured-note">${book.description || ""}</p>
