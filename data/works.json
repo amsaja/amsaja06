@@ -92,15 +92,15 @@
       "featured": true,
       "schedule": [
         {
-          "label": "1회",
+          "label": "1·2회",
           "date": "2026.12.01"
         },
         {
-          "label": "2회",
+          "label": "3·4회",
           "date": "2027.01.01"
         },
         {
-          "label": "3회",
+          "label": "5·6회 (최종)",
           "date": "2027.02.01"
         }
       ]
