@@ -122,13 +122,13 @@ async function renderSite() {
             <h4>연재 일정 <span>3회 연재</span></h4>
             <ol>
               ${schedule.map(item => {
-                const published = episodes.find(e => e.label === item.label || e.date === item.date);
-                const url = featuredURL(published?.url);
+                const published = episodes.filter(e => (e.label === item.label || e.date === item.date) && featuredURL(e.url));
+                const links = published.map(e => `<a href="${featuredEscape(e.url)}" target="_blank" rel="noopener noreferrer">${featuredEscape(e.label)} 읽기 ↗</a>`).join("");
                 const isoDate = String(item.date || "").replace(/\./g, "-");
                 return `<li>
                   <span class="featured-serial-episode">${featuredEscape(item.label)}</span>
                   <time datetime="${featuredEscape(isoDate)}">${featuredEscape(item.date)}</time>
-                  ${url ? `<a href="${featuredEscape(url)}" target="_blank" rel="noopener noreferrer">읽기 ↗</a>` : `<span class="featured-serial-upcoming">공개 예정</span>`}
+                  ${links ? `<span class="featured-serial-links">${links}</span>` : `<span class="featured-serial-upcoming">공개 예정</span>`}
                 </li>`;
               }).join("")}
             </ol>
