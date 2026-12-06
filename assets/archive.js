@@ -12,7 +12,8 @@ function makeArchiveItems(works, columns, talks, press, awards, translations, bl
       category: "작품", date: x.start_date || x.year,
       title: "「" + x.title + "」",
       detail: [x.type, x.publication, x.status, x.award].filter(Boolean).join(" · "),
-      url: (x.episodes || [])[0]?.url || ""
+      url: (x.episodes || [])[0]?.url || "",
+      episodes: (x.episodes || []).filter(e => e.label && /^https?:\/\//i.test(e.url || ""))
     })),
     ...(works.books || []).map(x => ({
       category: "작품", date: x.year, title: "『" + x.title + "』",
@@ -84,6 +85,19 @@ function archiveRow(item) {
     const detail = document.createElement("small");
     detail.textContent = item.detail;
     main.appendChild(detail);
+  }
+  if (item.episodes?.length > 1) {
+    const episodeLinks = document.createElement("small");
+    item.episodes.forEach((episode, index) => {
+      if (index) episodeLinks.append("　");
+      const link = document.createElement("a");
+      link.href = episode.url;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      link.textContent = episode.label + " 읽기 ↗";
+      episodeLinks.appendChild(link);
+    });
+    main.appendChild(episodeLinks);
   }
   article.appendChild(main);
 
